@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "nuxt build",
-    "dev": "nuxt dev",
+    "build": "node init && nuxt build",
+    "dev": "node init && nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"
@@ -21,7 +21,7 @@
     "@stripe/stripe-js": "^7.2.0",
     "@types/gsap": "^3.0.0",
     "axios": "^1.9.0",
-    "bcryptjs": "^3.0.2", 
+    "bcryptjs": "^3.0.2",
     "eslint": "^9.0.0",
     "gsap": "^3.12.7",
     "jsonwebtoken": "^9.0.2",
